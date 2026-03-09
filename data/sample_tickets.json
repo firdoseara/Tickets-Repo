@@ -1,0 +1,152 @@
+[
+  {
+    "ticket_id": "TKT-001",
+    "subject": "URGENT: Production database completely down - losing revenue every minute",
+    "body": "Our entire production database cluster crashed 20 minutes ago. ALL customers cannot access the application. Error: 'Connection refused on port 5432'. Our team has tried restarting the service but the database refuses to start. We are losing approximately $5,000 per minute. This is a P1 emergency. Please escalate to your highest-level engineers immediately. CEO is asking for updates every 5 minutes.",
+    "customer_email": "ops-lead@enterprise-corp.com",
+    "customer_name": "Marcus Chen",
+    "channel": "portal",
+    "tags": ["enterprise", "production-down"],
+    "metadata": {"account_tier": "enterprise", "mrr": 45000}
+  },
+  {
+    "ticket_id": "TKT-002",
+    "subject": "Unauthorized charges on my account - I want a refund NOW",
+    "body": "I have been charged $299.99 THREE TIMES this month for a subscription I cancelled in January. I have the cancellation confirmation email. This is theft. I have already contacted my credit card company to file a chargeback. If this is not resolved today with a FULL refund, I am reporting you to the BBB and posting about this on every social media platform. I am also consulting my lawyer. My account ID is ACC-78234.",
+    "customer_email": "angry.customer@gmail.com",
+    "customer_name": "Sarah Mitchell",
+    "channel": "email",
+    "tags": [],
+    "metadata": {}
+  },
+  {
+    "ticket_id": "TKT-003",
+    "subject": "Cannot login - account locked after reset",
+    "body": "Hi, I tried to reset my password yesterday and now I can't login at all. When I enter the new password it just says 'Invalid credentials'. I've tried 3 different browsers and cleared my cache. My email is user@company.org and my account ID is ACC-12098. I need access urgently as I have a presentation in 2 hours that requires the dashboard.",
+    "customer_email": "user@company.org",
+    "customer_name": "David Park",
+    "channel": "chat",
+    "tags": [],
+    "metadata": {}
+  },
+  {
+    "ticket_id": "TKT-004",
+    "subject": "Possible security breach - suspicious login activity detected",
+    "body": "I received an email notification that someone logged into my account from Russia (IP: 195.82.xx.xx) at 3:47 AM. I did not authorize this login. I have since changed my password but I'm worried about what data may have been accessed. My account has sensitive customer data including credit card numbers and personal information for over 500 customers. Please investigate immediately and confirm whether any data was exfiltrated. This may need to be reported to data protection authorities under GDPR Article 33.",
+    "customer_email": "security@fintech-startup.io",
+    "customer_name": "Emma Rodriguez",
+    "channel": "email",
+    "tags": ["security", "gdpr"],
+    "metadata": {"account_tier": "professional", "data_sensitivity": "high"}
+  },
+  {
+    "ticket_id": "TKT-005",
+    "subject": "API rate limiting is too restrictive for our use case",
+    "body": "We're currently on the Professional plan and hitting the 1000 req/minute rate limit consistently. Our data processing pipeline needs at least 5000 req/minute. We've already optimized our code as much as possible with batching and caching. Is there a way to get a higher rate limit? We'd be willing to upgrade or pay for dedicated capacity if needed. The current limits are blocking our ability to serve our customers in real-time.",
+    "customer_email": "backend-team@techco.com",
+    "customer_name": "James Wilson",
+    "channel": "portal",
+    "tags": ["api", "rate-limit"],
+    "metadata": {"account_tier": "professional"}
+  },
+  {
+    "ticket_id": "TKT-006",
+    "subject": "Payment failed but I was still charged",
+    "body": "I tried to upgrade my plan yesterday and the payment page showed an error saying 'Payment failed, please try again'. However, I can see a charge of $149 on my bank statement. My plan was NOT upgraded - I'm still on the free tier. Order reference: ORD-20250308-4521. Please either complete the upgrade or refund the charge. My account email is the one this ticket is from.",
+    "customer_email": "frustrated.user@outlook.com",
+    "customer_name": "Lisa Thompson",
+    "channel": "email",
+    "tags": [],
+    "metadata": {}
+  },
+  {
+    "ticket_id": "TKT-007",
+    "subject": "Data export feature produces corrupted CSV files",
+    "body": "When I export data from the Reports section, the CSV files are corrupted. Specifically: 1) Column headers are missing in some exports, 2) Date fields are showing Unix timestamps instead of readable dates, 3) Special characters (like é, ü, ñ) are garbled (encoding issue?). This is affecting about 60% of our exports. We export data daily for our accounting team. Error appears when exporting more than 10,000 rows. Version: v3.4.2",
+    "customer_email": "data-team@analytics-firm.com",
+    "customer_name": "Roberto Garcia",
+    "channel": "portal",
+    "tags": ["bug", "data-export"],
+    "metadata": {"product_version": "v3.4.2"}
+  },
+  {
+    "ticket_id": "TKT-008",
+    "subject": "How do I set up SSO with Okta?",
+    "body": "We're looking to configure Single Sign-On with Okta for our organization. I've read the documentation but I'm confused about step 3 where it asks for the 'Entity ID' and 'ACS URL'. Where do I find these values in your dashboard? Also, do we need to be on the Enterprise plan for SSO, or is it available on Professional? We have about 50 users who would benefit from this.",
+    "customer_email": "it-admin@medium-company.com",
+    "customer_name": "Alex Johnson",
+    "channel": "portal",
+    "tags": ["sso", "okta", "setup"],
+    "metadata": {"account_tier": "professional"}
+  },
+  {
+    "ticket_id": "TKT-009",
+    "subject": "Feature request: Dark mode support",
+    "body": "I'd love to see a dark mode option added to the web dashboard. I work late nights and the bright white interface is quite harsh on the eyes. Many modern apps offer this as a toggle in settings. I know this is probably low priority compared to other things, but wanted to put it on your radar. Thanks for the great product overall, it's been really helpful for our team!",
+    "customer_email": "happy.user@startup.io",
+    "customer_name": "Pita Havili",
+    "channel": "email",
+    "tags": ["feature-request", "ui"],
+    "metadata": {}
+  },
+  {
+    "ticket_id": "TKT-010",
+    "subject": "DSGVO Anfrage - Löschung meiner Daten",
+    "body": "Sehr geehrtes Support-Team,\n\nGemäß der Datenschutz-Grundverordnung (DSGVO) Artikel 17 fordere ich hiermit die vollständige Löschung aller meiner personenbezogenen Daten aus Ihren Systemen.\n\nMeine Kontonummer: ACC-EU-09821\nRegistrierte E-Mail: meine.email@web.de\n\nBitte bestätigen Sie den Eingang dieser Anfrage innerhalb von 72 Stunden und führen Sie die Löschung innerhalb von 30 Tagen durch, wie es die DSGVO vorschreibt.\n\nMit freundlichen Grüßen,\nHans Müller",
+    "customer_email": "meine.email@web.de",
+    "customer_name": "Hans Müller",
+    "channel": "email",
+    "tags": ["gdpr", "data-deletion"],
+    "metadata": {"region": "EU"}
+  },
+  {
+    "ticket_id": "TKT-011",
+    "subject": "",
+    "body": "My dashboard keeps showing a spinning loader and never loads. It's been like this for 2 days. I've tried on Chrome, Firefox, and my phone. My colleague on the same account can see it fine. Very frustrating. Please help.",
+    "customer_email": "confused.user@company.net",
+    "customer_name": "Tom Baker",
+    "channel": "chat",
+    "tags": [],
+    "metadata": {}
+  },
+  {
+    "ticket_id": "TKT-012",
+    "subject": "Wrong invoice amount - need corrected invoice for accounting",
+    "body": "The invoice for February (INV-2025-02-7823) shows $599/month but our contract (signed last October) locks us in at $449/month for 12 months. I've attached the signed contract. Our accounting department needs the corrected invoice by end of this week to close the monthly books. Can you issue a credit note and a corrected invoice? This should be straightforward - we just need the numbers to match our contract.",
+    "customer_email": "accounting@professional-services.co",
+    "customer_name": "Janet Kim",
+    "channel": "email",
+    "tags": ["invoice", "billing-dispute"],
+    "metadata": {}
+  },
+  {
+    "ticket_id": "TKT-013",
+    "subject": "Congratulations! You won a prize! Click here",
+    "body": "You have been selected as a winner of our special promotion! To claim your $1000 gift card, simply reply with your full name, date of birth, social security number, and credit card details. This offer expires in 24 hours! Claim now at http://suspicious-link.xyz/claim. Do not miss this amazing opportunity!!!",
+    "customer_email": "noreply@spam-domain.ru",
+    "customer_name": null,
+    "channel": "email",
+    "tags": [],
+    "metadata": {}
+  },
+  {
+    "ticket_id": "TKT-014",
+    "subject": "Bulk export API endpoint returning 500 errors intermittently",
+    "body": "Our integration with your bulk export API (POST /v2/exports/bulk) has been returning 500 Internal Server Errors about 15-20% of the time over the past 3 days. The errors are intermittent - same request will succeed then fail. We're using exponential backoff and retrying but this is causing delays in our data pipeline. Request IDs for failed calls: req_abc123, req_def456, req_ghi789. This is affecting our SLA with our own customers. We're on the Enterprise plan.",
+    "customer_email": "platform-team@data-company.com",
+    "customer_name": "Priya Sharma",
+    "channel": "api",
+    "tags": ["api", "500-error", "enterprise"],
+    "metadata": {"account_tier": "enterprise", "affected_endpoint": "/v2/exports/bulk"}
+  },
+  {
+    "ticket_id": "TKT-015",
+    "subject": "Compliment for your support team",
+    "body": "I just wanted to say thank you to your support team, especially Maria who helped me last week with my billing issue. She was incredibly patient, resolved everything quickly, and followed up the next day to make sure everything was still working. This kind of service is rare these days. Please pass along my appreciation to her manager. I've already recommended your product to two colleagues because of this experience!",
+    "customer_email": "satisfied.customer@happycorp.com",
+    "customer_name": "Michael O'Brien",
+    "channel": "email",
+    "tags": ["compliment", "positive-feedback"],
+    "metadata": {}
+  }
+]

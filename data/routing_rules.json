@@ -1,0 +1,65 @@
+{
+  "routing_matrix": {
+    "billing": {
+      "P1": {"team": "billing_team", "queue": "billing-critical", "sla_hours": 2, "tier": "T2", "assignee_type": "billing-specialist"},
+      "P2": {"team": "billing_team", "queue": "billing-urgent", "sla_hours": 4, "tier": "T2", "assignee_type": "billing-specialist"},
+      "P3": {"team": "billing_team", "queue": "billing-standard", "sla_hours": 24, "tier": "T1", "assignee_type": null},
+      "P4": {"team": "billing_team", "queue": "billing-general", "sla_hours": 48, "tier": "T1", "assignee_type": null}
+    },
+    "technical": {
+      "P1": {"team": "escalation_team", "queue": "tech-critical", "sla_hours": 1, "tier": "T3", "assignee_type": "senior-engineer"},
+      "P2": {"team": "tier2_technical", "queue": "tech-urgent", "sla_hours": 4, "tier": "T2", "assignee_type": "engineer"},
+      "P3": {"team": "tier2_technical", "queue": "tech-standard", "sla_hours": 24, "tier": "T2", "assignee_type": null},
+      "P4": {"team": "tier1_support", "queue": "tech-general", "sla_hours": 48, "tier": "T1", "assignee_type": null}
+    },
+    "account": {
+      "P1": {"team": "account_management", "queue": "account-critical", "sla_hours": 2, "tier": "T2", "assignee_type": "account-manager"},
+      "P2": {"team": "account_management", "queue": "account-urgent", "sla_hours": 8, "tier": "T2", "assignee_type": "account-manager"},
+      "P3": {"team": "tier1_support", "queue": "account-standard", "sla_hours": 24, "tier": "T1", "assignee_type": null},
+      "P4": {"team": "tier1_support", "queue": "account-general", "sla_hours": 48, "tier": "T1", "assignee_type": null}
+    },
+    "feature_request": {
+      "P1": {"team": "product_team", "queue": "product-review", "sla_hours": 72, "tier": "T1", "assignee_type": "product-manager"},
+      "P2": {"team": "product_team", "queue": "product-review", "sla_hours": 72, "tier": "T1", "assignee_type": "product-manager"},
+      "P3": {"team": "product_team", "queue": "product-backlog", "sla_hours": 168, "tier": "T1", "assignee_type": null},
+      "P4": {"team": "product_team", "queue": "product-backlog", "sla_hours": 168, "tier": "T1", "assignee_type": null}
+    },
+    "complaint": {
+      "P1": {"team": "escalation_team", "queue": "complaint-critical", "sla_hours": 2, "tier": "T3", "assignee_type": "senior-support"},
+      "P2": {"team": "tier2_technical", "queue": "complaint-urgent", "sla_hours": 8, "tier": "T2", "assignee_type": "senior-support"},
+      "P3": {"team": "tier1_support", "queue": "complaint-standard", "sla_hours": 24, "tier": "T1", "assignee_type": null},
+      "P4": {"team": "tier1_support", "queue": "complaint-general", "sla_hours": 48, "tier": "T1", "assignee_type": null}
+    },
+    "security": {
+      "P1": {"team": "security_team", "queue": "security-incident", "sla_hours": 1, "tier": "T4", "assignee_type": "security-analyst"},
+      "P2": {"team": "security_team", "queue": "security-review", "sla_hours": 4, "tier": "T3", "assignee_type": "security-analyst"},
+      "P3": {"team": "security_team", "queue": "security-standard", "sla_hours": 24, "tier": "T3", "assignee_type": null},
+      "P4": {"team": "security_team", "queue": "security-general", "sla_hours": 48, "tier": "T2", "assignee_type": null}
+    },
+    "compliance": {
+      "P1": {"team": "legal_team", "queue": "compliance-urgent", "sla_hours": 4, "tier": "T3", "assignee_type": "compliance-officer"},
+      "P2": {"team": "legal_team", "queue": "compliance-standard", "sla_hours": 24, "tier": "T3", "assignee_type": "compliance-officer"},
+      "P3": {"team": "legal_team", "queue": "compliance-standard", "sla_hours": 72, "tier": "T2", "assignee_type": null},
+      "P4": {"team": "legal_team", "queue": "compliance-general", "sla_hours": 168, "tier": "T2", "assignee_type": null}
+    },
+    "spam": {
+      "P1": {"team": "tier1_support", "queue": "spam-review", "sla_hours": 168, "tier": "T1", "assignee_type": null},
+      "P2": {"team": "tier1_support", "queue": "spam-review", "sla_hours": 168, "tier": "T1", "assignee_type": null},
+      "P3": {"team": "tier1_support", "queue": "spam-review", "sla_hours": 168, "tier": "T1", "assignee_type": null},
+      "P4": {"team": "tier1_support", "queue": "spam-auto-close", "sla_hours": 168, "tier": "T1", "assignee_type": null}
+    },
+    "other": {
+      "P1": {"team": "escalation_team", "queue": "general-critical", "sla_hours": 4, "tier": "T2", "assignee_type": null},
+      "P2": {"team": "tier1_support", "queue": "general-urgent", "sla_hours": 8, "tier": "T1", "assignee_type": null},
+      "P3": {"team": "tier1_support", "queue": "general-standard", "sla_hours": 48, "tier": "T1", "assignee_type": null},
+      "P4": {"team": "tier1_support", "queue": "general-low", "sla_hours": 72, "tier": "T1", "assignee_type": null}
+    }
+  },
+  "escalation_overrides": {
+    "legal-risk": {"team": "legal_team", "queue": "legal-escalation", "sla_hours": 4},
+    "security-incident": {"team": "security_team", "queue": "security-incident", "sla_hours": 1},
+    "data-breach": {"team": "security_team", "queue": "security-incident", "sla_hours": 1},
+    "executive": {"team": "escalation_team", "queue": "exec-escalation", "sla_hours": 2},
+    "vip": {"sla_hours_reduction_factor": 0.5}
+  }
+}
